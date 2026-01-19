@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servis Renovasi & Hiasan Dalaman</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* OVERLAY TEXT */
+.hero-text {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  background: rgba(0,0,0,0.55);
+  padding: 16px 24px;
+  border-radius: 12px;
+}
+
+.hero-text h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.hero-text p {
+  margin: 6px 0 0;
+  font-size: 14px;
+}
+
+/* HOTSPOT */
+.hotspot {
+  position: absolute;
+  padding: 10px 18px;
+  border-radius: 30px;
+  background: rgba(0, 123, 255, 0.85);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.hotspot:hover {
+  transform: scale(1.1);
+  background: #005eff;
+}
+
+/* POSISI HOTSPOT (LARASKAN IKUT GAMBAR) */
+.floor {
+  bottom: 18%;
+  left: 45%;
+}
+
+.wall {
+  top: 45%;
+  left: 18%;
+}
+
+.ceiling {
+  top: 18%;
+  left: 48%;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 20px;
+  }
+
+  .hotspot {
+    font-size: 12px;
+    padding: 8px 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+  <img src="interior.jpg" alt="Reka Bentuk Dalaman Rumah">
+
+  <div class="hero-text">
+    <h1>Pilih Servis Anda</h1>
+    <p>Tekan bahagian rumah untuk maklumat & tempahan</p>
+  </div>
+
+  <button class="hotspot floor" onclick="contact('SPC Flooring')">Lantai</button>
+  <button class="hotspot wall" onclick="contact('Fluted Panel')">Dinding</button>
+  <button class="hotspot ceiling" onclick="contact('Ceiling Design')">Siling</button>
+
+</section>
+
+<script>
+function contact(service) {
+  const phone = '601167847837'; // tukar jika perlu
+  const text = `Saya berminat dengan servis ${service}. Mohon info lanjut.`;
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank');
+}
+</script>
+
+</body>
+</html>
